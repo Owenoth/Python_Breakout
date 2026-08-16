@@ -1,2 +1,3 @@
 # Python_Breakout
-Read "README" bro
+Make sure to put all these files into a folder called "코딩2" before running them.
+Then, take care.
